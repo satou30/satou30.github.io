@@ -1,0 +1,30 @@
+name: 不具合の報告 / Bug report
+description: アプリの不具合を報告する / Report a problem with an app
+title: "[Bug] "
+body:
+  - type: dropdown
+    id: app
+    attributes:
+      label: 対象のアプリ / App
+      options:
+        - かしこい本棚
+        - VulnWatch
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 内容 / What happened
+      description: 何をしたときに、どうなりましたか？ 再現手順があれば教えてください。
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: iOS のバージョンと機種 / iOS version and device
+      placeholder: "例: iOS 27.0 / iPhone 15 Pro"
+  - type: markdown
+    attributes:
+      value: |
+        **この Issue は公開されます。個人情報（氏名、メールアドレス、位置情報など）は書き込まないでください。**
+        This issue is public. Please do not include personal information.
