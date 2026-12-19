@@ -9,6 +9,7 @@ body:
       options:
         - かしこい本棚
         - VulnWatch
+        - みずログ
     validations:
       required: true
   - type: textarea
